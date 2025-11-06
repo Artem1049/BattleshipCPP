@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Launch Battleship",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/battleship.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/w64devkit/bin/g++.exe"
+        }
+    ]
+}
